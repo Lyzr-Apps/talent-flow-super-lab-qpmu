@@ -1,0 +1,14 @@
+{
+  "agent_name": "Candidate Matching Agent Test B",
+  "agent_id": "69a07b463d02513103740050",
+  "description": "Test agent for model discovery",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": "string"
+  },
+  "example_response": {
+    "result": "sample string"
+  }
+}

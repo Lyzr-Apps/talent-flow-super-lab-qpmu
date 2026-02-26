@@ -1,0 +1,62 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "69a07ab5151d9793b6f2d082",
+  "description": "Generates role-specific screening assessment questions, evaluates candidate responses, and produces suitability scores with strengths/gaps analysis.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "screening_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "category": "string",
+        "evaluation": "string",
+        "score": "number"
+      }
+    ],
+    "scores": {
+      "technical_score": "number",
+      "communication_score": "number",
+      "problem_solving_score": "number",
+      "experience_relevance_score": "number",
+      "overall_suitability": "number"
+    },
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "recommendation": "string",
+    "confidence_level": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "screening_questions": [
+      {
+        "question_number": 0,
+        "question": "sample string",
+        "category": "sample string",
+        "evaluation": "sample string",
+        "score": 0
+      }
+    ],
+    "scores": {
+      "technical_score": 0,
+      "communication_score": 0,
+      "problem_solving_score": 0,
+      "experience_relevance_score": 0,
+      "overall_suitability": 0
+    },
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "confidence_level": "sample string"
+  }
+}

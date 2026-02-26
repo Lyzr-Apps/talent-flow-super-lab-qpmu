@@ -1,0 +1,66 @@
+{
+  "agent_name": "Pipeline Tracker Agent",
+  "agent_id": "69a07ab637338bab9db7e006",
+  "description": "Summarizes the current state of all active requisitions across pipeline stages, identifies bottlenecks, and provides actionable recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pipeline_summary": {
+      "total_candidates": "number",
+      "sourced": "number",
+      "matched": "number",
+      "evaluated": "number",
+      "interviewed": "number",
+      "offered": "number"
+    },
+    "stage_details": [
+      {
+        "stage": "string",
+        "count": "number",
+        "conversion_rate": "string",
+        "avg_time_in_stage": "string",
+        "status": "string"
+      }
+    ],
+    "bottlenecks": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "urgent_items": [
+      "string"
+    ],
+    "overall_health": "string"
+  },
+  "example_response": {
+    "pipeline_summary": {
+      "total_candidates": 0,
+      "sourced": 0,
+      "matched": 0,
+      "evaluated": 0,
+      "interviewed": 0,
+      "offered": 0
+    },
+    "stage_details": [
+      {
+        "stage": "sample string",
+        "count": 0,
+        "conversion_rate": "sample string",
+        "avg_time_in_stage": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "bottlenecks": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "urgent_items": [
+      "sample string"
+    ],
+    "overall_health": "sample string"
+  }
+}

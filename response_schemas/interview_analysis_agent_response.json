@@ -1,0 +1,38 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a07b463d02513103740052",
+  "description": "Analyzes interview notes and transcripts to compile structured, unbiased evaluation reports with hire/no-hire recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "evaluation": {
+      "communication_skills": { "score": "number", "feedback": "string" },
+      "technical_depth": { "score": "number", "feedback": "string" },
+      "cultural_alignment": { "score": "number", "feedback": "string" },
+      "problem_solving": { "score": "number", "feedback": "string" },
+      "leadership_potential": { "score": "number", "feedback": "string" }
+    },
+    "overall_recommendation": "string",
+    "confidence_score": "number",
+    "key_highlights": ["string"],
+    "areas_of_concern": ["string"],
+    "summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "evaluation": {
+      "communication_skills": { "score": 0, "feedback": "sample string" },
+      "technical_depth": { "score": 0, "feedback": "sample string" },
+      "cultural_alignment": { "score": 0, "feedback": "sample string" },
+      "problem_solving": { "score": 0, "feedback": "sample string" },
+      "leadership_potential": { "score": 0, "feedback": "sample string" }
+    },
+    "overall_recommendation": "sample string",
+    "confidence_score": 0,
+    "key_highlights": ["sample string"],
+    "areas_of_concern": ["sample string"],
+    "summary": "sample string"
+  }
+}

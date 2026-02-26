@@ -1,0 +1,44 @@
+{
+  "agent_name": "Candidate Sourcing Agent",
+  "agent_id": "69a07ab43a887d899042b213",
+  "description": "Scans the web to identify and shortlist relevant candidates based on job description requirements, role specifications, and target platforms. Returns structured candidate profiles with contact details and relevance scores.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidates": [
+      {
+        "name": "string",
+        "current_title": "string",
+        "current_company": "string",
+        "skills": [
+          "string"
+        ],
+        "years_experience": "number",
+        "relevance_score": "number",
+        "match_summary": "string",
+        "location": "string"
+      }
+    ],
+    "search_summary": "string",
+    "total_found": "number"
+  },
+  "example_response": {
+    "candidates": [
+      {
+        "name": "sample string",
+        "current_title": "sample string",
+        "current_company": "sample string",
+        "skills": [
+          "sample string"
+        ],
+        "years_experience": 0,
+        "relevance_score": 0,
+        "match_summary": "sample string",
+        "location": "sample string"
+      }
+    ],
+    "search_summary": "sample string",
+    "total_found": 0
+  }
+}
